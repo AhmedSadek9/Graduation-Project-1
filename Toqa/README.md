@@ -48,4 +48,4 @@ This test is considered preliminary and is not part of the main quantitative eva
 - Dataset files and large model weights are not included in this repository.
 
 ## Part of WANAS Graduation Project
-WANAS is a personalized memory assistance system designed to support elderly people.
+WANAS is a personalized memory assistance system designed to support elderly people..
