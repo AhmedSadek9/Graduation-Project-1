@@ -1,0 +1,51 @@
+Index,Reference,Prediction,WER,CER,Status
+0,Ashley likes it but Kelly is wary of Don.," Ashley likes it, but Kelly is aware of them.",0.2222222222222222,0.15,Success
+1,It is unclear how many different variants of the calculator were made., It is unclear how many different variants of the calculator were made.,0.0,0.0,Success
+2,Have you seen it?, Have you seen it?,0.0,0.0,Success
+3,I’m coming to that., I'm coming to that,0.25,0.05555555555555555,Success
+4,Our busiest time of year is in February., Do Jun Song,1.0,0.8717948717948718,Success
+5,Here is the money you wanted., Excuse Paizong.,1.0,0.7857142857142857,Success
+6,Two men are blowing into pipes., Two men are blowing into pipes.,0.0,0.0,Success
+7,A dog is jumping into the water., a dog is jumping into the water,0.0,0.0,Success
+8,Please do not feed the ducks!, Please do not feed the ducks.,0.0,0.0,Success
+9,Sauce for the goose is sauce for the gander., Sauce for the goose is a sauce for the canned tart.,0.3333333333333333,0.20930232558139536,Success
+10,I was delayed for almost an hour because of roadworks, I was delayed for almost an hour because of roadworks.,0.0,0.0,Success
+11,That kind of one-upmanship will ruin their friendship., That kind of one-upmanship will ruin their friendship.,0.0,0.0,Success
+12,"As the astronaut walked into the translucent pod, it transformed into an opaque material."," As the astronaut walked into the translucent pod, it transformed into an opaque material.",0.0,0.0,Success
+13,Do you still remember your old account's password?, Do you still remember your old account's password?,0.0,0.0,Success
+14,"First of all, I am introducing the facilitators of this science camp."," First of all, I am introducing the facilitators of this science camp.",0.0,0.0,Success
+15,"Wearing his new sandals, he descended the stairs silently."," Wearing his sandals, he descended the stairs silently.",0.1111111111111111,0.07142857142857142,Success
+16,But everything had changed., But everything had changed.,0.0,0.0,Success
+17,"I am proud of you, he said."," I'm proud of you, he said.",0.2857142857142857,0.08,Success
+18,Note: Disc three also contains video for Another Day and the keyboard solo.," Note, disk three also contains a video for another day and the keyboard sorrow.",0.23076923076923078,0.0821917808219178,Success
+19,Her ashes were later scattered at the Brooklyn Botanical Gardens., Her ashes were later scattered at the Blutkline Botanical Gardens.,0.1,0.078125,Success
+20,After this his back was too injured to allow him to wrestle.," After this, his buck was too injured to allow him to wrestle.",0.08333333333333333,0.01694915254237288,Success
+21,All of them are good., All of them are good.,0.0,0.0,Success
+22,The pipe ran almost the length of the ditch., The pipe ran almost the length of the ditch.,0.0,0.0,Success
+23,The hinge on the door creaked with old age., The hinge on the door creaked with old age.,0.0,0.0,Success
+24,The conservation park occupies in land in the gazetted locality of Sandalwood., The conservation park occupies land in the gazetted locality of Sandalwood.,0.08333333333333333,0.03896103896103896,Success
+25,"They are known as ""satem"" branches, after the Avestan word for ""hundred"".", They are known as Sodom branches after the Avestan world for 100.,0.25,0.16417910447761194,Success
+26,In this way one gets a respectable definition of Hasse-Weil L-function for A.," In this way, one gets a respectable definition of a Heiswell L function for a",0.3076923076923077,0.0945945945945946,Success
+27,Only that there are four of them., What is that there are four of them?,0.2857142857142857,0.21875,Success
+28,"Winnipeg, at the time, elected ten members by preferential balloting in an at-large poll."," Winnipeg, at the time, elected team members by preferential balloting in an at-large poll.",0.07142857142857142,0.023529411764705882,Success
+29,During the era of silent films these were accompanied by the Paxtonville Orchestra.," During the era of silent films, these were accompanied by Paxtonville Orchestra.",0.07692307692307693,0.04878048780487805,Success
+30,What is it you want?, What is it you want?,0.0,0.0,Success
+31,"A song, a Girl, a maid."," A song, a girl, a maid",0.0,0.0,Success
+32,"No, you cannot have that lollipop."," No, you cannot have that lollipop.",0.0,0.0,Success
+33,Ratzinger has published numerous recordings and remixes for other artists., Ratzinger has published numerous recordings and remixes for other artists.,0.0,0.0,Success
+34,He had a disagreement with the Franciscan order., He had a disagreement with the Franciscan Order.,0.0,0.0,Success
+35,Two shots were fired from its artillery., Two shots were fired from its artillery.,0.0,0.0,Success
+36,I’ll leave you with the most famous., I'll leave you with the most famous.,0.14285714285714285,0.02857142857142857,Success
+37,What is the best route to my destination?, What is the best route to my destination?,0.0,0.0,Success
+38,He looked like one who had passed through an uncomfortable hour or two., He looked like one who had passed through an uncomfortable hour or two.,0.0,0.0,Success
+39,He had no idea what inter alia meant., He had no idea what inter-ilia meant.,0.25,0.05555555555555555,Success
+40,The little pink ones are so cute., The little pink ones are so cute.,0.0,0.0,Success
+41,"Olivia, have you seen my keys?"," Olivia, have you seen my keys?",0.0,0.0,Success
+42,Have you met Peter?, Have you met Peter?,0.0,0.0,Success
+43,I am afraid that I would need to charge you for that., I am afraid that I would need to charge you for that.,0.0,0.0,Success
+44,"Mutes little instruments on the bridge of the violin, deadening the sound."," Mutes the little instruments on the bridge of the violin, deadening the sound.",0.08333333333333333,0.05555555555555555,Success
+45,Is Hareton to be a beggar?, Is Harriton to be a beggar?,0.16666666666666666,0.08,Success
+46,"Damn thee, kiss me!", Them three kiss me.,0.5,0.29411764705882354,Success
+47,"Over time the couple has four more children, although William never warms to them."," Over time, the couple has four more children, although William never warms to them.",0.0,0.0,Success
+48,"It enjoyed moderate success, entering the top forty on various record charts."," It enjoyed moderate success, entering the top 40 on various record charts.",0.08333333333333333,0.06666666666666667,Success
+49,"To be honest, most people who have something to say get published now."," To be honest, most people who have something to say get published now.",0.0,0.0,Success
