@@ -1,0 +1,12 @@
+torch
+transformers
+datasets
+evaluate
+jiwer
+librosa
+soundfile
+numpy
+pandas
+matplotlib
+tqdm
+accelerate

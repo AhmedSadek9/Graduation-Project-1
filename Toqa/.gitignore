@@ -1,0 +1,40 @@
+
+# Python cache
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Model checkpoints and weights
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.ckpt
+models/
+
+# Dataset files
+data/
+datasets/
+*.wav
+*.mp3
+*.flac
+
+# Secrets and credentials
+.env
+*.key
+credentials.json
+token.json
+
+# Temporary files
+*.tmp
+*.log
+.DS_Store
+Thumbs.db
