@@ -1,0 +1,102 @@
+{
+  "medicine_span": {
+    "en": {
+      "rule_based": {
+        "records": 24,
+        "TP": 20,
+        "FP": 1,
+        "FN": 0,
+        "precision": 0.9523809523809523,
+        "recall": 1.0,
+        "F1": 0.975609756097561,
+        "exact_records": 23,
+        "exact_record_accuracy": 0.9583333333333334
+      },
+      "lightweight_ml": {
+        "records": 24,
+        "TP": 18,
+        "FP": 4,
+        "FN": 2,
+        "precision": 0.8181818181818182,
+        "recall": 0.9,
+        "F1": 0.8571428571428572,
+        "exact_records": 20,
+        "exact_record_accuracy": 0.8333333333333334
+      }
+    },
+    "ar-EG": {
+      "rule_based": {
+        "records": 24,
+        "TP": 19,
+        "FP": 2,
+        "FN": 0,
+        "precision": 0.9047619047619048,
+        "recall": 1.0,
+        "F1": 0.9500000000000001,
+        "exact_records": 22,
+        "exact_record_accuracy": 0.9166666666666666
+      },
+      "lightweight_ml": {
+        "records": 24,
+        "TP": 16,
+        "FP": 4,
+        "FN": 3,
+        "precision": 0.8,
+        "recall": 0.8421052631578947,
+        "F1": 0.8205128205128205,
+        "exact_records": 17,
+        "exact_record_accuracy": 0.7083333333333334
+      }
+    }
+  },
+  "time_expression": {
+    "en": {
+      "rule_based": {
+        "records": 24,
+        "TP": 19,
+        "FP": 2,
+        "FN": 0,
+        "precision": 0.9047619047619048,
+        "recall": 1.0,
+        "F1": 0.9500000000000001,
+        "exact_records": 22,
+        "exact_record_accuracy": 0.9166666666666666
+      },
+      "lightweight_ml": {
+        "records": 24,
+        "TP": 18,
+        "FP": 4,
+        "FN": 1,
+        "precision": 0.8181818181818182,
+        "recall": 0.9473684210526315,
+        "F1": 0.8780487804878049,
+        "exact_records": 20,
+        "exact_record_accuracy": 0.8333333333333334
+      }
+    },
+    "ar-EG": {
+      "rule_based": {
+        "records": 24,
+        "TP": 17,
+        "FP": 0,
+        "FN": 0,
+        "precision": 1.0,
+        "recall": 1.0,
+        "F1": 1.0,
+        "exact_records": 24,
+        "exact_record_accuracy": 1.0
+      },
+      "lightweight_ml": {
+        "records": 24,
+        "TP": 11,
+        "FP": 13,
+        "FN": 6,
+        "precision": 0.4583333333333333,
+        "recall": 0.6470588235294118,
+        "F1": 0.5365853658536585,
+        "exact_records": 14,
+        "exact_record_accuracy": 0.5833333333333334
+      }
+    }
+  }
+}

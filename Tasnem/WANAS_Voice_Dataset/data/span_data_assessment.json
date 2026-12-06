@@ -1,0 +1,88 @@
+[
+  {
+    "field": "medicine",
+    "labeled": 194,
+    "missing": 46,
+    "invalid": 0,
+    "unique_spans": 35,
+    "languages": {
+      "en": 97,
+      "ar-EG": 97
+    },
+    "intents": {
+      "CONFIRMATION": 40,
+      "DENIAL": 38,
+      "UNCERTAINTY": 36,
+      "PRIOR_DOSE": 40,
+      "SCHEDULE_QUESTION": 40
+    },
+    "bio_counts": {
+      "O": 1227,
+      "B": 193,
+      "I": 30,
+      "PARTIAL": 1
+    }
+  },
+  {
+    "field": "time",
+    "labeled": 174,
+    "missing": 66,
+    "invalid": 0,
+    "unique_spans": 107,
+    "languages": {
+      "en": 84,
+      "ar-EG": 90
+    },
+    "intents": {
+      "CONFIRMATION": 28,
+      "DENIAL": 22,
+      "DELAY": 40,
+      "UNCERTAINTY": 7,
+      "PRIOR_DOSE": 40,
+      "SCHEDULE_QUESTION": 37
+    },
+    "bio_counts": {
+      "O": 954,
+      "B": 174,
+      "I": 142
+    }
+  },
+  {
+    "field": "duration",
+    "labeled": 40,
+    "missing": 200,
+    "invalid": 0,
+    "unique_spans": 23,
+    "languages": {
+      "en": 20,
+      "ar-EG": 20
+    },
+    "intents": {
+      "DELAY": 40
+    },
+    "bio_counts": {
+      "O": 237,
+      "B": 40,
+      "I": 39
+    }
+  },
+  {
+    "field": "negation",
+    "labeled": 40,
+    "missing": 200,
+    "invalid": 0,
+    "unique_spans": 19,
+    "languages": {
+      "en": 20,
+      "ar-EG": 20
+    },
+    "intents": {
+      "DENIAL": 40
+    },
+    "bio_counts": {
+      "O": 219,
+      "B": 40,
+      "I": 27
+    }
+  }
+]

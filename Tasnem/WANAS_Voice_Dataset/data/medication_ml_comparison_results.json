@@ -1,0 +1,1063 @@
+{
+  "experiment": "WANAS rule-based vs lightweight ML",
+  "training_records": 192,
+  "testing_records": 48,
+  "random_seed": 42,
+  "fields": {
+    "medicine_span": {
+      "training_time_seconds": 0.8544916000682861,
+      "testing_time_seconds": 0.03174600005149841,
+      "baseline": {
+        "true_positive": 39,
+        "false_positive": 3,
+        "false_negative": 0,
+        "precision": 0.9285714285714286,
+        "recall": 1.0,
+        "f1": 0.962962962962963,
+        "exact_record_accuracy": 0.9375,
+        "exact_records": 45,
+        "total_records": 48
+      },
+      "lightweight_ml": {
+        "true_positive": 34,
+        "false_positive": 8,
+        "false_negative": 5,
+        "precision": 0.8095238095238095,
+        "recall": 0.8717948717948718,
+        "f1": 0.8395061728395062,
+        "exact_record_accuracy": 0.7708333333333334,
+        "exact_records": 37,
+        "total_records": 48
+      },
+      "examples": [
+        {
+          "utterance_id": "WANAS_NEW_007",
+          "text": "I have just taken the prescribed pill.",
+          "reference": "prescribed pill",
+          "rule_based_prediction": [
+            "prescribed pill"
+          ],
+          "ml_prediction": [
+            "prescribed pill"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_009",
+          "text": "I finished taking my tablet now.",
+          "reference": "tablet",
+          "rule_based_prediction": [
+            "tablet"
+          ],
+          "ml_prediction": [
+            "tablet"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_019",
+          "text": "My daily pill is already taken.",
+          "reference": "daily pill",
+          "rule_based_prediction": [
+            "daily pill"
+          ],
+          "ml_prediction": [
+            "pill"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_020",
+          "text": "I just finished taking the medicine.",
+          "reference": "medicine",
+          "rule_based_prediction": [
+            "medicine"
+          ],
+          "ml_prediction": [
+            "medicine"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_027",
+          "text": "أنا لسه واخد الدوا الموصوف لي.",
+          "reference": "الدوا",
+          "rule_based_prediction": [
+            "الدوا"
+          ],
+          "ml_prediction": [
+            "الدوا"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_028",
+          "text": "متقلقش، أخدت دوا السكر.",
+          "reference": "دوا السكر",
+          "rule_based_prediction": [
+            "دوا السكر"
+          ],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_031",
+          "text": "قرص بالليل اتاخد خلاص.",
+          "reference": "قرص",
+          "rule_based_prediction": [
+            "قرص"
+          ],
+          "ml_prediction": [
+            "قرص"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_035",
+          "text": "الجرعة خلصت، أنا أخدت الحباية.",
+          "reference": "الحباية",
+          "rule_based_prediction": [
+            "الحباية"
+          ],
+          "ml_prediction": [
+            "الجرعة",
+            "الحباية"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_047",
+          "text": "I have not taken my diabetes medicine.",
+          "reference": "diabetes medicine",
+          "rule_based_prediction": [
+            "diabetes medicine"
+          ],
+          "ml_prediction": [
+            "diabetes medicine"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_051",
+          "text": "No, I skipped my evening pill.",
+          "reference": "evening pill",
+          "rule_based_prediction": [
+            "evening pill"
+          ],
+          "ml_prediction": [
+            "evening pill"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_053",
+          "text": "I forgot my daily pill.",
+          "reference": "daily pill",
+          "rule_based_prediction": [
+            "daily pill"
+          ],
+          "ml_prediction": [
+            "pill"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_055",
+          "text": "I still need to take my tablet.",
+          "reference": "tablet",
+          "rule_based_prediction": [
+            "tablet"
+          ],
+          "ml_prediction": [
+            "tablet"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_064",
+          "text": "أنا ماخدتش الدوا النهارده.",
+          "reference": "الدوا",
+          "rule_based_prediction": [
+            "الدوا"
+          ],
+          "ml_prediction": [
+            "الدوا"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_067",
+          "text": "لأ، ماخدتش دوا السكر.",
+          "reference": "دوا السكر",
+          "rule_based_prediction": [
+            "دوا السكر"
+          ],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_069",
+          "text": "أنا لسه ماخدتش العلاج.",
+          "reference": "العلاج",
+          "rule_based_prediction": [
+            "العلاج"
+          ],
+          "ml_prediction": [
+            "العلاج"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_078",
+          "text": "الجرعة فاتتني النهارده.",
+          "reference": "الجرعة",
+          "rule_based_prediction": [
+            "الجرعة"
+          ],
+          "ml_prediction": [
+            "الجرعة"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_083",
+          "text": "Please remind me after 20 minutes.",
+          "reference": null,
+          "rule_based_prediction": [],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_085",
+          "text": "Remind me again in 5 minutes.",
+          "reference": null,
+          "rule_based_prediction": [],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_094",
+          "text": "I'll take my medicine in 2 hours.",
+          "reference": null,
+          "rule_based_prediction": [
+            "medicine"
+          ],
+          "ml_prediction": [
+            "medicine"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_095",
+          "text": "Remind me in 30 minutes, please.",
+          "reference": null,
+          "rule_based_prediction": [],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_101",
+          "text": "فكرني آخد الدوا كمان ١٠ دقايق.",
+          "reference": null,
+          "rule_based_prediction": [
+            "الدوا"
+          ],
+          "ml_prediction": [
+            "الدوا"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_102",
+          "text": "هاخد القرص بعد ربع ساعة.",
+          "reference": null,
+          "rule_based_prediction": [
+            "القرص"
+          ],
+          "ml_prediction": [
+            "القرص"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_112",
+          "text": "ممكن تفكرني بعد ٥ دقايق؟",
+          "reference": null,
+          "rule_based_prediction": [],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_118",
+          "text": "استنى ساعة قبل ما تفكرني تاني.",
+          "reference": null,
+          "rule_based_prediction": [],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_122",
+          "text": "I can't remember whether I had the tablet.",
+          "reference": "tablet",
+          "rule_based_prediction": [
+            "tablet"
+          ],
+          "ml_prediction": [
+            "tablet"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_123",
+          "text": "Maybe I took my pill, but I'm not certain.",
+          "reference": "pill",
+          "rule_based_prediction": [
+            "pill"
+          ],
+          "ml_prediction": [
+            "pill"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_125",
+          "text": "I'm unsure if the morning dose was taken.",
+          "reference": "dose",
+          "rule_based_prediction": [
+            "dose"
+          ],
+          "ml_prediction": [
+            "dose",
+            "morning"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_137",
+          "text": "I'm uncertain about my medication today.",
+          "reference": "medication",
+          "rule_based_prediction": [
+            "medication"
+          ],
+          "ml_prediction": [
+            "medication"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_141",
+          "text": "مش متأكد أنا أخدت الدوا ولا لأ.",
+          "reference": "الدوا",
+          "rule_based_prediction": [
+            "الدوا"
+          ],
+          "ml_prediction": [
+            "الدوا"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_147",
+          "text": "مش فاكر إذا كنت بلعت القرص.",
+          "reference": "القرص",
+          "rule_based_prediction": [
+            "القرص"
+          ],
+          "ml_prediction": [
+            "القرص"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_153",
+          "text": "مش عارف أخدت دوا السكر ولا لأ.",
+          "reference": "دوا السكر",
+          "rule_based_prediction": [
+            "دوا السكر"
+          ],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_155",
+          "text": "ممكن أكون أخدته، بس مش متأكد.",
+          "reference": null,
+          "rule_based_prediction": [],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_167",
+          "text": "I took the tablet last week.",
+          "reference": "tablet",
+          "rule_based_prediction": [
+            "tablet"
+          ],
+          "ml_prediction": [
+            "tablet"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_171",
+          "text": "I took the tablet before breakfast.",
+          "reference": "tablet",
+          "rule_based_prediction": [
+            "tablet"
+          ],
+          "ml_prediction": [
+            "tablet"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_172",
+          "text": "I took my medication this afternoon.",
+          "reference": "medication",
+          "rule_based_prediction": [
+            "medication"
+          ],
+          "ml_prediction": [
+            "medication"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_180",
+          "text": "I had my pill yesterday afternoon.",
+          "reference": "pill",
+          "rule_based_prediction": [
+            "pill"
+          ],
+          "ml_prediction": [
+            "pill"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_183",
+          "text": "أخدت الحباية من ساعتين.",
+          "reference": "الحباية",
+          "rule_based_prediction": [
+            "الحباية"
+          ],
+          "ml_prediction": [
+            "الحباية"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_194",
+          "text": "أخدت الحباية بدري الصبح.",
+          "reference": "الحباية",
+          "rule_based_prediction": [
+            "الحباية"
+          ],
+          "ml_prediction": [
+            "الحباية",
+            "الصبح"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_195",
+          "text": "أخدت الجرعة امبارح قبل ما أنام.",
+          "reference": "الجرعة",
+          "rule_based_prediction": [
+            "الجرعة"
+          ],
+          "ml_prediction": [
+            "الجرعة"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_197",
+          "text": "أخدت القرص من يومين.",
+          "reference": "القرص",
+          "rule_based_prediction": [
+            "القرص"
+          ],
+          "ml_prediction": [
+            "القرص"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_201",
+          "text": "When should I take my next dose?",
+          "reference": "dose",
+          "rule_based_prediction": [
+            "dose"
+          ],
+          "ml_prediction": [
+            "dose"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_210",
+          "text": "Should I take this medicine before sleeping?",
+          "reference": "medicine",
+          "rule_based_prediction": [
+            "medicine"
+          ],
+          "ml_prediction": [
+            "medicine"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_212",
+          "text": "Am I meant to take the pill after lunch?",
+          "reference": "pill",
+          "rule_based_prediction": [
+            "pill"
+          ],
+          "ml_prediction": [
+            "pill"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_219",
+          "text": "Is the medicine due before breakfast tomorrow?",
+          "reference": "medicine",
+          "rule_based_prediction": [
+            "medicine"
+          ],
+          "ml_prediction": [
+            "medicine"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_224",
+          "text": "ميعاد العلاج بالليل الساعة كام؟",
+          "reference": "العلاج",
+          "rule_based_prediction": [
+            "العلاج"
+          ],
+          "ml_prediction": [
+            "العلاج"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_234",
+          "text": "آخد الجرعة الجاية مع العشا؟",
+          "reference": "الجرعة",
+          "rule_based_prediction": [
+            "الجرعة"
+          ],
+          "ml_prediction": [
+            "الجرعة"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_235",
+          "text": "إيه المعاد الصح عشان آخد الدوا؟",
+          "reference": "الدوا",
+          "rule_based_prediction": [
+            "الدوا"
+          ],
+          "ml_prediction": [
+            "الدوا"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_236",
+          "text": "آخد القرص الصبح ولا بالليل؟",
+          "reference": "القرص",
+          "rule_based_prediction": [
+            "القرص"
+          ],
+          "ml_prediction": [
+            "القرص"
+          ]
+        }
+      ]
+    },
+    "time_expression": {
+      "training_time_seconds": 0.38777809985913336,
+      "testing_time_seconds": 0.052011300111189485,
+      "baseline": {
+        "true_positive": 36,
+        "false_positive": 2,
+        "false_negative": 0,
+        "precision": 0.9473684210526315,
+        "recall": 1.0,
+        "f1": 0.972972972972973,
+        "exact_record_accuracy": 0.9583333333333334,
+        "exact_records": 46,
+        "total_records": 48
+      },
+      "lightweight_ml": {
+        "true_positive": 29,
+        "false_positive": 17,
+        "false_negative": 7,
+        "precision": 0.6304347826086957,
+        "recall": 0.8055555555555556,
+        "f1": 0.7073170731707318,
+        "exact_record_accuracy": 0.7083333333333334,
+        "exact_records": 34,
+        "total_records": 48
+      },
+      "examples": [
+        {
+          "utterance_id": "WANAS_NEW_007",
+          "text": "I have just taken the prescribed pill.",
+          "reference": "just",
+          "rule_based_prediction": [
+            "just"
+          ],
+          "ml_prediction": [
+            "just"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_009",
+          "text": "I finished taking my tablet now.",
+          "reference": "now",
+          "rule_based_prediction": [
+            "now"
+          ],
+          "ml_prediction": [
+            "now"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_019",
+          "text": "My daily pill is already taken.",
+          "reference": "already",
+          "rule_based_prediction": [
+            "already"
+          ],
+          "ml_prediction": [
+            "daily"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_020",
+          "text": "I just finished taking the medicine.",
+          "reference": "just",
+          "rule_based_prediction": [
+            "just"
+          ],
+          "ml_prediction": [
+            "just"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_027",
+          "text": "أنا لسه واخد الدوا الموصوف لي.",
+          "reference": "لسه",
+          "rule_based_prediction": [
+            "لسه"
+          ],
+          "ml_prediction": [
+            "لسه"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_028",
+          "text": "متقلقش، أخدت دوا السكر.",
+          "reference": null,
+          "rule_based_prediction": [],
+          "ml_prediction": [
+            "السكر"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_031",
+          "text": "قرص بالليل اتاخد خلاص.",
+          "reference": "خلاص",
+          "rule_based_prediction": [
+            "خلاص"
+          ],
+          "ml_prediction": [
+            "بالليل",
+            "خلاص"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_035",
+          "text": "الجرعة خلصت، أنا أخدت الحباية.",
+          "reference": null,
+          "rule_based_prediction": [],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_047",
+          "text": "I have not taken my diabetes medicine.",
+          "reference": null,
+          "rule_based_prediction": [],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_051",
+          "text": "No, I skipped my evening pill.",
+          "reference": null,
+          "rule_based_prediction": [
+            "evening"
+          ],
+          "ml_prediction": [
+            "evening"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_053",
+          "text": "I forgot my daily pill.",
+          "reference": null,
+          "rule_based_prediction": [
+            "daily"
+          ],
+          "ml_prediction": [
+            "daily"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_055",
+          "text": "I still need to take my tablet.",
+          "reference": "still",
+          "rule_based_prediction": [
+            "still"
+          ],
+          "ml_prediction": [
+            "still"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_064",
+          "text": "أنا ماخدتش الدوا النهارده.",
+          "reference": "النهارده",
+          "rule_based_prediction": [
+            "النهارده"
+          ],
+          "ml_prediction": [
+            "النهارده"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_067",
+          "text": "لأ، ماخدتش دوا السكر.",
+          "reference": null,
+          "rule_based_prediction": [],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_069",
+          "text": "أنا لسه ماخدتش العلاج.",
+          "reference": "لسه",
+          "rule_based_prediction": [
+            "لسه"
+          ],
+          "ml_prediction": [
+            "لسه"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_078",
+          "text": "الجرعة فاتتني النهارده.",
+          "reference": "النهارده",
+          "rule_based_prediction": [
+            "النهارده"
+          ],
+          "ml_prediction": [
+            "النهارده"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_083",
+          "text": "Please remind me after 20 minutes.",
+          "reference": "20 minutes",
+          "rule_based_prediction": [
+            "20 minutes"
+          ],
+          "ml_prediction": [
+            "20 minutes"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_085",
+          "text": "Remind me again in 5 minutes.",
+          "reference": "5 minutes",
+          "rule_based_prediction": [
+            "5 minutes"
+          ],
+          "ml_prediction": [
+            "5 minutes"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_094",
+          "text": "I'll take my medicine in 2 hours.",
+          "reference": "2 hours",
+          "rule_based_prediction": [
+            "2 hours"
+          ],
+          "ml_prediction": [
+            "2 hours"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_095",
+          "text": "Remind me in 30 minutes, please.",
+          "reference": "30 minutes",
+          "rule_based_prediction": [
+            "30 minutes"
+          ],
+          "ml_prediction": [
+            "30 minutes"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_101",
+          "text": "فكرني آخد الدوا كمان ١٠ دقايق.",
+          "reference": "١٠ دقايق",
+          "rule_based_prediction": [
+            "١٠ دقايق"
+          ],
+          "ml_prediction": [
+            "١٠ دقايق"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_102",
+          "text": "هاخد القرص بعد ربع ساعة.",
+          "reference": "ربع ساعة",
+          "rule_based_prediction": [
+            "ربع ساعة"
+          ],
+          "ml_prediction": [
+            "ربع ساعة"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_112",
+          "text": "ممكن تفكرني بعد ٥ دقايق؟",
+          "reference": "٥ دقايق",
+          "rule_based_prediction": [
+            "٥ دقايق"
+          ],
+          "ml_prediction": [
+            "٥ دقايق"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_118",
+          "text": "استنى ساعة قبل ما تفكرني تاني.",
+          "reference": "ساعة",
+          "rule_based_prediction": [
+            "ساعة"
+          ],
+          "ml_prediction": [
+            "ساعة",
+            "قبل"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_122",
+          "text": "I can't remember whether I had the tablet.",
+          "reference": null,
+          "rule_based_prediction": [],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_123",
+          "text": "Maybe I took my pill, but I'm not certain.",
+          "reference": null,
+          "rule_based_prediction": [],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_125",
+          "text": "I'm unsure if the morning dose was taken.",
+          "reference": "morning",
+          "rule_based_prediction": [
+            "morning"
+          ],
+          "ml_prediction": [
+            "morning"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_137",
+          "text": "I'm uncertain about my medication today.",
+          "reference": "today",
+          "rule_based_prediction": [
+            "today"
+          ],
+          "ml_prediction": [
+            "today"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_141",
+          "text": "مش متأكد أنا أخدت الدوا ولا لأ.",
+          "reference": null,
+          "rule_based_prediction": [],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_147",
+          "text": "مش فاكر إذا كنت بلعت القرص.",
+          "reference": null,
+          "rule_based_prediction": [],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_153",
+          "text": "مش عارف أخدت دوا السكر ولا لأ.",
+          "reference": null,
+          "rule_based_prediction": [],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_155",
+          "text": "ممكن أكون أخدته، بس مش متأكد.",
+          "reference": null,
+          "rule_based_prediction": [],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_167",
+          "text": "I took the tablet last week.",
+          "reference": "last week",
+          "rule_based_prediction": [
+            "last week"
+          ],
+          "ml_prediction": [
+            "last week"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_171",
+          "text": "I took the tablet before breakfast.",
+          "reference": "before breakfast",
+          "rule_based_prediction": [
+            "before breakfast"
+          ],
+          "ml_prediction": [
+            "before breakfast"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_172",
+          "text": "I took my medication this afternoon.",
+          "reference": "this afternoon",
+          "rule_based_prediction": [
+            "this afternoon"
+          ],
+          "ml_prediction": [
+            "this afternoon"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_180",
+          "text": "I had my pill yesterday afternoon.",
+          "reference": "yesterday afternoon",
+          "rule_based_prediction": [
+            "yesterday afternoon"
+          ],
+          "ml_prediction": [
+            "yesterday afternoon"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_183",
+          "text": "أخدت الحباية من ساعتين.",
+          "reference": "من ساعتين",
+          "rule_based_prediction": [
+            "من ساعتين"
+          ],
+          "ml_prediction": [
+            "ساعتين",
+            "من"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_194",
+          "text": "أخدت الحباية بدري الصبح.",
+          "reference": "بدري الصبح",
+          "rule_based_prediction": [
+            "بدري الصبح"
+          ],
+          "ml_prediction": [
+            "الصبح",
+            "بدري"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_195",
+          "text": "أخدت الجرعة امبارح قبل ما أنام.",
+          "reference": "امبارح",
+          "rule_based_prediction": [
+            "امبارح"
+          ],
+          "ml_prediction": [
+            "امبارح",
+            "قبل ما أنام"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_197",
+          "text": "أخدت القرص من يومين.",
+          "reference": "من يومين",
+          "rule_based_prediction": [
+            "من يومين"
+          ],
+          "ml_prediction": [
+            "من يومين"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_201",
+          "text": "When should I take my next dose?",
+          "reference": "next",
+          "rule_based_prediction": [
+            "next"
+          ],
+          "ml_prediction": [
+            "next"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_210",
+          "text": "Should I take this medicine before sleeping?",
+          "reference": "before sleeping",
+          "rule_based_prediction": [
+            "before sleeping"
+          ],
+          "ml_prediction": [
+            "before sleeping",
+            "this"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_212",
+          "text": "Am I meant to take the pill after lunch?",
+          "reference": "after lunch",
+          "rule_based_prediction": [
+            "after lunch"
+          ],
+          "ml_prediction": [
+            "after lunch"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_219",
+          "text": "Is the medicine due before breakfast tomorrow?",
+          "reference": "before breakfast tomorrow",
+          "rule_based_prediction": [
+            "before breakfast tomorrow"
+          ],
+          "ml_prediction": [
+            "before breakfast tomorrow"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_224",
+          "text": "ميعاد العلاج بالليل الساعة كام؟",
+          "reference": "بالليل",
+          "rule_based_prediction": [
+            "بالليل"
+          ],
+          "ml_prediction": [
+            "بالليل الساعة كام"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_234",
+          "text": "آخد الجرعة الجاية مع العشا؟",
+          "reference": "مع العشا",
+          "rule_based_prediction": [
+            "مع العشا"
+          ],
+          "ml_prediction": [
+            "الجاية",
+            "العشا"
+          ]
+        },
+        {
+          "utterance_id": "WANAS_NEW_235",
+          "text": "إيه المعاد الصح عشان آخد الدوا؟",
+          "reference": "المعاد",
+          "rule_based_prediction": [
+            "المعاد"
+          ],
+          "ml_prediction": []
+        },
+        {
+          "utterance_id": "WANAS_NEW_236",
+          "text": "آخد القرص الصبح ولا بالليل؟",
+          "reference": "الصبح ولا بالليل",
+          "rule_based_prediction": [
+            "الصبح ولا بالليل"
+          ],
+          "ml_prediction": [
+            "الصبح ولا",
+            "بالليل"
+          ]
+        }
+      ]
+    }
+  },
+  "total_training_time_seconds": 1.2422696999274194,
+  "total_testing_time_seconds": 0.0837573001626879
+}

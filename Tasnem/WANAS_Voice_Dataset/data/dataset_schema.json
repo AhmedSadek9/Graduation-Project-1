@@ -1,0 +1,35 @@
+{
+    "dataset_name": "WANAS Medication Voice Commands Dataset",
+    "version": "1.0",
+    "languages": [
+        "en",
+        "ar-EG"
+    ],
+    "total_scenarios": 240,
+    "total_utterances": 240,
+    "intents": [
+        "CONFIRMATION",
+        "DENIAL",
+        "DELAY",
+        "UNCERTAINTY",
+        "PRIOR_DOSE",
+        "SCHEDULE_QUESTION"
+    ],
+    "fields": {
+        "scenario_id": "Unique ID for an underlying utterance scenario; shared only by deliberate paraphrases of the same scenario",
+        "utterance_id": "Unique ID for each utterance",
+        "language": "en or ar-EG",
+        "text": "Original spoken sentence",
+        "intent": "Expected meaning of the utterance",
+        "medicine": "Normalized medication reference, including generic references such as medicine, tablet, pills, or dose; null if no medication reference exists",
+        "medicine_span": "Exact medicine words in the utterance, or null",
+        "time_expression": "Exact words expressing a time or temporal reference, or null",
+        "relevant_time": "CURRENT, FUTURE, PAST, RECENT_PAST, UNCERTAIN, or NOT_SPECIFIED",
+        "postponement_duration_minutes": "Numeric delay in minutes, or null",
+        "duration_span": "Exact words expressing the delay, or null",
+        "negation_present": "Whether negation is present",
+        "negation_span": "Exact negation words, or null",
+        "needs_clarification": "Whether the glasses should ask a follow-up question",
+        "annotation_rationale": "Why these reference labels were assigned"
+    }
+}
