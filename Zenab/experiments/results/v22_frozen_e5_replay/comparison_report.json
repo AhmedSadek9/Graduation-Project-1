@@ -1,0 +1,732 @@
+{
+  "scope": "SYNTHETIC - REPEATED / PREVIOUSLY INSPECTED SPLITS, NOT INDEPENDENT BLIND EVALUATION",
+  "time_utc": "2026-12-06T22:12:01.881045+00:00",
+  "configuration_id": "zinab-e5-question-only-typeguard-exploratory-v1",
+  "model": "intfloat/multilingual-e5-small",
+  "frozen_threshold": 0.8824205,
+  "fixed_threshold": true,
+  "fact_type_guard": "fact_type_guard_step15.allowed_fact_types",
+  "input_sha256": {
+    "old_facts": "115ddabc3bf756fafe344ced351d161092adbcfc6ac0d72184ecee8840da2b97",
+    "new_xlsx": "3a491461866d54392e56264cb0744db8203ca5a0ed334da8650512393449eda9",
+    "questions": "b40f2d968b13f8611897dc30ae8328b23a5d51d21b8dc94984f1a8c016290b20",
+    "config": "2f643223afb285a610b8436ca3378aa521d54fa80367f57e9a2d11f3b243f88b"
+  },
+  "changed_text_facts": [
+    "person-001-F04",
+    "person-001-F06",
+    "person-002-F04",
+    "person-002-F06",
+    "person-003-F04",
+    "person-003-F06",
+    "person-004-F04",
+    "person-004-F06",
+    "person-005-F04",
+    "person-005-F06",
+    "person-006-F04",
+    "person-006-F06",
+    "person-007-F04",
+    "person-007-F06",
+    "person-008-F06",
+    "person-009-F04",
+    "person-009-F06",
+    "person-010-F04",
+    "person-010-F06",
+    "person-011-F04",
+    "person-011-F06",
+    "person-012-F04",
+    "person-012-F06",
+    "person-013-F04",
+    "person-013-F06",
+    "person-014-F04",
+    "person-014-F06",
+    "person-015-F04",
+    "person-015-F06",
+    "person-016-F04",
+    "person-016-F06",
+    "person-017-F04",
+    "person-017-F06",
+    "person-018-F04",
+    "person-018-F06",
+    "person-019-F04",
+    "person-019-F06",
+    "person-020-F04",
+    "person-020-F06"
+  ],
+  "v21": {
+    "train": {
+      "n": 78,
+      "answerable_n": 60,
+      "unanswerable_n": 18,
+      "top1_raw_ranking_correct_n": 51,
+      "recall_at_3": 1.0,
+      "mrr_at_5": 0.9222,
+      "accepted_correct_n": 12,
+      "accepted_wrong_n": 0,
+      "missed_answerable_n": 48,
+      "unsupported_answers_n": 0,
+      "correct_abstentions_n": 18
+    },
+    "validation": {
+      "n": 26,
+      "answerable_n": 20,
+      "unanswerable_n": 6,
+      "top1_raw_ranking_correct_n": 17,
+      "recall_at_3": 0.9,
+      "mrr_at_5": 0.9,
+      "accepted_correct_n": 4,
+      "accepted_wrong_n": 0,
+      "missed_answerable_n": 16,
+      "unsupported_answers_n": 0,
+      "correct_abstentions_n": 6
+    },
+    "test": {
+      "n": 36,
+      "answerable_n": 20,
+      "unanswerable_n": 16,
+      "top1_raw_ranking_correct_n": 18,
+      "recall_at_3": 1.0,
+      "mrr_at_5": 0.95,
+      "accepted_correct_n": 3,
+      "accepted_wrong_n": 0,
+      "missed_answerable_n": 17,
+      "unsupported_answers_n": 0,
+      "correct_abstentions_n": 16
+    }
+  },
+  "v22": {
+    "train": {
+      "n": 78,
+      "answerable_n": 60,
+      "unanswerable_n": 18,
+      "top1_raw_ranking_correct_n": 54,
+      "recall_at_3": 1.0,
+      "mrr_at_5": 0.95,
+      "accepted_correct_n": 13,
+      "accepted_wrong_n": 0,
+      "missed_answerable_n": 47,
+      "unsupported_answers_n": 0,
+      "correct_abstentions_n": 18
+    },
+    "validation": {
+      "n": 26,
+      "answerable_n": 20,
+      "unanswerable_n": 6,
+      "top1_raw_ranking_correct_n": 17,
+      "recall_at_3": 0.95,
+      "mrr_at_5": 0.91,
+      "accepted_correct_n": 5,
+      "accepted_wrong_n": 0,
+      "missed_answerable_n": 15,
+      "unsupported_answers_n": 0,
+      "correct_abstentions_n": 6
+    },
+    "test": {
+      "n": 36,
+      "answerable_n": 20,
+      "unanswerable_n": 16,
+      "top1_raw_ranking_correct_n": 18,
+      "recall_at_3": 1.0,
+      "mrr_at_5": 0.95,
+      "accepted_correct_n": 4,
+      "accepted_wrong_n": 0,
+      "missed_answerable_n": 16,
+      "unsupported_answers_n": 0,
+      "correct_abstentions_n": 16
+    }
+  },
+  "ranking_or_selection_change_count": 65,
+  "ranking_or_selection_changes": [
+    {
+      "query_id": "Q-person-001-01",
+      "split": "train",
+      "old_top1": "person-001-F01",
+      "new_top1": "person-001-F01",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-001-02",
+      "split": "train",
+      "old_top1": "person-001-F01",
+      "new_top1": "person-001-F06",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-001-03",
+      "split": "train",
+      "old_top1": "person-001-F01",
+      "new_top1": "person-001-F01",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-002-01",
+      "split": "train",
+      "old_top1": "person-002-F01",
+      "new_top1": "person-002-F01",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-002-03",
+      "split": "train",
+      "old_top1": "person-002-F01",
+      "new_top1": "person-002-F01",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-003-01",
+      "split": "train",
+      "old_top1": "person-003-F03",
+      "new_top1": "person-003-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-005-01",
+      "split": "train",
+      "old_top1": "person-005-F01",
+      "new_top1": "person-005-F01",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-005-03",
+      "split": "train",
+      "old_top1": "person-005-F01",
+      "new_top1": "person-005-F01",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-006-02",
+      "split": "train",
+      "old_top1": "person-006-F03",
+      "new_top1": "person-006-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-007-01",
+      "split": "train",
+      "old_top1": "person-007-F03",
+      "new_top1": "person-007-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-008-01",
+      "split": "train",
+      "old_top1": "person-008-F01",
+      "new_top1": "person-008-F01",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-009-01",
+      "split": "train",
+      "old_top1": "person-009-F03",
+      "new_top1": "person-009-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-009-02",
+      "split": "train",
+      "old_top1": "person-009-F06",
+      "new_top1": "person-009-F06",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-010-01",
+      "split": "train",
+      "old_top1": "person-010-F01",
+      "new_top1": "person-010-F01",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-010-02",
+      "split": "train",
+      "old_top1": "person-010-F06",
+      "new_top1": "person-010-F06",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-011-02",
+      "split": "train",
+      "old_top1": "person-011-F06",
+      "new_top1": "person-011-F06",
+      "old_selected": "person-011-F06",
+      "new_selected": "person-011-F06",
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-011-03",
+      "split": "train",
+      "old_top1": "person-011-F03",
+      "new_top1": "person-011-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-012-02",
+      "split": "train",
+      "old_top1": "person-012-F05",
+      "new_top1": "person-012-F05",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-012-03",
+      "split": "train",
+      "old_top1": "person-012-F01",
+      "new_top1": "person-012-F01",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-013-01",
+      "split": "validation",
+      "old_top1": "person-013-F03",
+      "new_top1": "person-013-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-014-01",
+      "split": "validation",
+      "old_top1": "person-014-F01",
+      "new_top1": "person-014-F01",
+      "old_selected": "person-014-F01",
+      "new_selected": "person-014-F01",
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-015-01",
+      "split": "validation",
+      "old_top1": "person-015-F01",
+      "new_top1": "person-015-F01",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-016-02",
+      "split": "validation",
+      "old_top1": "person-016-F06",
+      "new_top1": "person-016-F06",
+      "old_selected": "person-016-F06",
+      "new_selected": "person-016-F06",
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-016-03",
+      "split": "validation",
+      "old_top1": "person-016-F03",
+      "new_top1": "person-016-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-018-01",
+      "split": "test",
+      "old_top1": "person-018-F01",
+      "new_top1": "person-018-F01",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-018-03",
+      "split": "test",
+      "old_top1": "person-018-F01",
+      "new_top1": "person-018-F01",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-019-02",
+      "split": "test",
+      "old_top1": "person-019-F01",
+      "new_top1": "person-019-F01",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-020-01",
+      "split": "test",
+      "old_top1": "person-020-F01",
+      "new_top1": "person-020-F01",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-020-02",
+      "split": "test",
+      "old_top1": "person-020-F06",
+      "new_top1": "person-020-F06",
+      "old_selected": "person-020-F06",
+      "new_selected": "person-020-F06",
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-020-03",
+      "split": "test",
+      "old_top1": "person-020-F01",
+      "new_top1": "person-020-F01",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-001-04",
+      "split": "train",
+      "old_top1": "person-001-F03",
+      "new_top1": "person-001-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-001-05",
+      "split": "train",
+      "old_top1": "person-001-F04",
+      "new_top1": "person-001-F04",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-002-05",
+      "split": "train",
+      "old_top1": "person-002-F04",
+      "new_top1": "person-002-F04",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-002-06",
+      "split": "train",
+      "old_top1": "person-002-F05",
+      "new_top1": "person-002-F05",
+      "old_selected": "person-002-F05",
+      "new_selected": "person-002-F05",
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-003-04",
+      "split": "train",
+      "old_top1": "person-003-F03",
+      "new_top1": "person-003-F03",
+      "old_selected": "person-003-F03",
+      "new_selected": "person-003-F03",
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-003-06",
+      "split": "train",
+      "old_top1": "person-003-F05",
+      "new_top1": "person-003-F05",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-005-04",
+      "split": "train",
+      "old_top1": "person-005-F03",
+      "new_top1": "person-005-F03",
+      "old_selected": "person-005-F03",
+      "new_selected": "person-005-F03",
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-005-06",
+      "split": "train",
+      "old_top1": "person-005-F05",
+      "new_top1": "person-005-F05",
+      "old_selected": "person-005-F05",
+      "new_selected": "person-005-F05",
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-006-05",
+      "split": "train",
+      "old_top1": "person-006-F02",
+      "new_top1": "person-006-F04",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-007-04",
+      "split": "train",
+      "old_top1": "person-007-F03",
+      "new_top1": "person-007-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-007-05",
+      "split": "train",
+      "old_top1": "person-007-F04",
+      "new_top1": "person-007-F04",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-007-06",
+      "split": "train",
+      "old_top1": "person-007-F05",
+      "new_top1": "person-007-F05",
+      "old_selected": "person-007-F05",
+      "new_selected": "person-007-F05",
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-009-04",
+      "split": "train",
+      "old_top1": "person-009-F03",
+      "new_top1": "person-009-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-009-06",
+      "split": "train",
+      "old_top1": "person-009-F05",
+      "new_top1": "person-009-F05",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-010-04",
+      "split": "train",
+      "old_top1": "person-010-F03",
+      "new_top1": "person-010-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-010-05",
+      "split": "train",
+      "old_top1": "person-010-F05",
+      "new_top1": "person-010-F04",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-012-04",
+      "split": "train",
+      "old_top1": "person-012-F03",
+      "new_top1": "person-012-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-012-05",
+      "split": "train",
+      "old_top1": "person-012-F04",
+      "new_top1": "person-012-F04",
+      "old_selected": null,
+      "new_selected": "person-012-F04",
+      "ranking_changed": false
+    },
+    {
+      "query_id": "Q-person-012-06",
+      "split": "train",
+      "old_top1": "person-012-F05",
+      "new_top1": "person-012-F05",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-013-05",
+      "split": "validation",
+      "old_top1": "person-013-F04",
+      "new_top1": "person-013-F04",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-013-06",
+      "split": "validation",
+      "old_top1": "person-013-F05",
+      "new_top1": "person-013-F05",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-014-04",
+      "split": "validation",
+      "old_top1": "person-014-F03",
+      "new_top1": "person-014-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-014-05",
+      "split": "validation",
+      "old_top1": "person-014-F04",
+      "new_top1": "person-014-F04",
+      "old_selected": null,
+      "new_selected": "person-014-F04",
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-014-06",
+      "split": "validation",
+      "old_top1": "person-014-F05",
+      "new_top1": "person-014-F05",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-015-04",
+      "split": "validation",
+      "old_top1": "person-015-F03",
+      "new_top1": "person-015-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-015-05",
+      "split": "validation",
+      "old_top1": "person-015-F01",
+      "new_top1": "person-015-F01",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-016-04",
+      "split": "validation",
+      "old_top1": "person-016-F03",
+      "new_top1": "person-016-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-016-05",
+      "split": "validation",
+      "old_top1": "person-016-F04",
+      "new_top1": "person-016-F04",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-017-06",
+      "split": "test",
+      "old_top1": "person-017-F05",
+      "new_top1": "person-017-F05",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-018-06",
+      "split": "test",
+      "old_top1": "person-018-F05",
+      "new_top1": "person-018-F05",
+      "old_selected": "person-018-F05",
+      "new_selected": "person-018-F05",
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-019-04",
+      "split": "test",
+      "old_top1": "person-019-F03",
+      "new_top1": "person-019-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-019-05",
+      "split": "test",
+      "old_top1": "person-019-F04",
+      "new_top1": "person-019-F04",
+      "old_selected": null,
+      "new_selected": "person-019-F04",
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-019-06",
+      "split": "test",
+      "old_top1": "person-019-F05",
+      "new_top1": "person-019-F05",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-020-04",
+      "split": "test",
+      "old_top1": "person-020-F03",
+      "new_top1": "person-020-F03",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    },
+    {
+      "query_id": "Q-person-020-06",
+      "split": "test",
+      "old_top1": "person-020-F05",
+      "new_top1": "person-020-F05",
+      "old_selected": null,
+      "new_selected": null,
+      "ranking_changed": true
+    }
+  ],
+  "limitations": [
+    "Not a production approval",
+    "Known synthetic questions",
+    "Scores may differ across library/model versions",
+    "No actual face/STT data"
+  ]
+}
