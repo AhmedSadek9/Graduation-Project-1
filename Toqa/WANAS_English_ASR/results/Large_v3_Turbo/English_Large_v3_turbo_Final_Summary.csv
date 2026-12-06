@@ -1,0 +1,2 @@
+Model,Dataset,Total_Samples,Successful,Errors,Corpus_WER,Corpus_CER,Mean_Sample_WER,Mean_Sample_CER,Median_Sample_WER,Median_Sample_CER,Runtime_Resume_Session_Minutes
+Whisper Large-v3-turbo,English - American Male,7485,7485,0,0.04802247738643042,0.01624284928140877,0.05142089835367695,0.018449485655185456,0.0,0.0,53.69

@@ -1,0 +1,2 @@
+Model,Dataset,Total_Samples,Successful,Errors,Corpus_WER,Corpus_CER,Mean_Sample_WER,Mean_Sample_CER,Median_Sample_WER,Median_Sample_CER,Runtime_Minutes
+Whisper Medium.en,English - American Male,7485,7485,0,0.05600711019366677,0.019895574603381896,0.08641554386578774,0.05130549668151467,0.0,0.0,58.3
